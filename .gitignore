@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.env
+.env.*
+.claude/settings.local.json
+.impeccable/config.local.json

@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T22:50:55.493071+00:00",
+  "title": "Design System: Cobrador",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Verde noche",
+        "canonical": "#10281e",
+        "tonalRamp": [
+          "#183429",
+          "#2b5c47",
+          "#3d8466",
+          "#50ab85",
+          "#76bfa1",
+          "#9ed2bc",
+          "#c6e4d8",
+          "#eef7f3"
+        ]
+      },
+      "lime": {
+        "role": "primary",
+        "displayName": "Lima eléctrica",
+        "canonical": "#c9f24b",
+        "tonalRamp": [
+          "#35420a",
+          "#5d7512",
+          "#85a81a",
+          "#adda21",
+          "#c0e551",
+          "#d3ec84",
+          "#e5f4b6",
+          "#f7fce9"
+        ]
+      },
+      "lime-hover": {
+        "role": "neutral",
+        "displayName": "lime-hover",
+        "canonical": "#bbe636",
+        "tonalRamp": [
+          "#33400d",
+          "#5a7017",
+          "#81a021",
+          "#a8d12a",
+          "#bddd59",
+          "#d0e789",
+          "#e3f1b9",
+          "#f7fbea"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "pale": {
+        "role": "neutral",
+        "displayName": "Verde pálido",
+        "canonical": "#f1f6ef",
+        "tonalRamp": [
+          "#222f1d",
+          "#3d5333",
+          "#57784a",
+          "#719c60",
+          "#91b383",
+          "#b1c9a7",
+          "#d1dfcb",
+          "#f1f5ef"
+        ]
+      },
+      "pale-strong": {
+        "role": "neutral",
+        "displayName": "pale-strong",
+        "canonical": "#e4ede1",
+        "tonalRamp": [
+          "#222e1e",
+          "#3c5235",
+          "#56754c",
+          "#709863",
+          "#90b086",
+          "#b0c7a9",
+          "#d1decc",
+          "#f1f5f0"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Musgo",
+        "canonical": "#54675d",
+        "tonalRamp": [
+          "#232a26",
+          "#3e4943",
+          "#586960",
+          "#73897d",
+          "#92a39a",
+          "#b2beb8",
+          "#d1d9d5",
+          "#f1f3f2"
+        ]
+      },
+      "on-ink": {
+        "role": "neutral",
+        "displayName": "on-ink",
+        "canonical": "#c3d4ca",
+        "tonalRamp": [
+          "#212c25",
+          "#3a4d42",
+          "#536e5e",
+          "#6c8f7b",
+          "#8da998",
+          "#aec2b6",
+          "#cfdbd4",
+          "#f0f4f2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "line",
+        "canonical": "#dfe8e1",
+        "tonalRamp": [
+          "#212c23",
+          "#3a4d3e",
+          "#536e59",
+          "#6c8f74",
+          "#8da993",
+          "#aec2b2",
+          "#cfdbd2",
+          "#f0f4f1"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "field",
+        "canonical": "#84978c",
+        "tonalRamp": [
+          "#242926",
+          "#3f4843",
+          "#5a675f",
+          "#75877c",
+          "#94a29a",
+          "#b3bdb7",
+          "#d2d8d5",
+          "#f1f3f2"
+        ]
+      },
+      "green": {
+        "role": "state",
+        "displayName": "green",
+        "canonical": "#0b7a46",
+        "tonalRamp": [
+          "#0b4128",
+          "#147346",
+          "#1ca565",
+          "#25d783",
+          "#54e29f",
+          "#86eabb",
+          "#b7f3d7",
+          "#e9fbf3"
+        ]
+      },
+      "amber": {
+        "role": "state",
+        "displayName": "amber",
+        "canonical": "#a5420a",
+        "tonalRamp": [
+          "#431e09",
+          "#763511",
+          "#a94c18",
+          "#dc631f",
+          "#e6864f",
+          "#eda982",
+          "#f5ccb6",
+          "#fcf0e9"
+        ]
+      },
+      "blue": {
+        "role": "state",
+        "displayName": "blue",
+        "canonical": "#2257b8",
+        "tonalRamp": [
+          "#10203d",
+          "#1c386b",
+          "#285099",
+          "#3468c7",
+          "#608ad5",
+          "#8eace2",
+          "#bdceee",
+          "#ebf0fa"
+        ]
+      },
+      "red": {
+        "role": "state",
+        "displayName": "red",
+        "canonical": "#b3231f",
+        "tonalRamp": [
+          "#3d110f",
+          "#6c1d1b",
+          "#9a2a27",
+          "#c93632",
+          "#d7625f",
+          "#e3908d",
+          "#eebdbc",
+          "#faebeb"
+        ]
+      }
+    },
+    "shadows": [
+      {
+        "name": "toast",
+        "value": "0 8px 28px rgba(16,40,30,.28)",
+        "purpose": "Mensaje breve"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Cambios de estado"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "359px"
+      },
+      {
+        "name": "wide-phone",
+        "value": "560px"
+      },
+      {
+        "name": "desktop",
+        "value": "960px"
+      },
+      {
+        "name": "two-columns",
+        "value": "1200px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "La acción de la pantalla.",
+      "html": "<button class=\"ds-p\">Cobrar una cuenta</button>",
+      "css": ".ds-p{font:650 16px Onest,system-ui,sans-serif;min-height:48px;padding:8px 18px;border:0;border-radius:12px;background:#c9f24b;color:#10281e;cursor:pointer;transition:background .15s,transform .15s}.ds-p:hover{background:#bbe636}.ds-p:active{transform:scale(.98)}.ds-p:focus-visible{outline:3px solid #10281e;outline-offset:2px}"
+    },
+    {
+      "name": "Botón secundario",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acciones de apoyo.",
+      "html": "<button class=\"ds-s\">Atrás</button>",
+      "css": ".ds-s{font:650 16px Onest,system-ui,sans-serif;min-height:48px;padding:8px 18px;border:0;border-radius:12px;background:#e4ede1;color:#10281e;cursor:pointer;transition:background .15s,transform .15s}.ds-s:hover{background:#d6e3d2}.ds-s:active{transform:scale(.98)}.ds-s:focus-visible{outline:3px solid #10281e;outline-offset:2px}"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "description": "Entrada de texto.",
+      "html": "<input class=\"ds-i\" placeholder=\"Ej: Cena en Napoli\">",
+      "css": ".ds-i{font:500 16px Onest,system-ui,sans-serif;min-height:48px;padding:8px 14px;border:1px solid #84978c;border-radius:12px;color:#10281e}.ds-i:focus-visible{outline:2px solid #10281e}"
+    },
+    {
+      "name": "Navegación activa",
+      "kind": "nav",
+      "description": "Sección actual en la barra lateral.",
+      "html": "<a class=\"ds-n\" href=\"#\">Inicio</a>",
+      "css": ".ds-n{font:650 16px Onest,system-ui,sans-serif;display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:12px;background:#10281e;color:#fff;text-decoration:none}.ds-n:focus-visible{outline:3px solid #10281e;outline-offset:2px}"
+    },
+    {
+      "name": "Persona",
+      "kind": "custom",
+      "description": "Lleno pagó, contorno por confirmar, punteado falta.",
+      "html": "<div class=\"ds-a\"><i class=\"ds-ok\">C</i><i class=\"ds-w\">D</i><i class=\"ds-d\">A</i></div>",
+      "css": ".ds-a{display:flex;gap:8px}.ds-a i{display:grid;place-items:center;width:40px;height:40px;box-sizing:border-box;border-radius:50%;font:700 16px Onest,system-ui,sans-serif}.ds-ok{background:#7c3aed;color:#fff}.ds-w{border:2.5px solid #be123c;color:#be123c}.ds-d{border:1.5px dashed #6d8076;color:#54675d}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Lima eléctrica",
+    "overview": "Estructura limpia y familiar, con contraste alto y una sola chispa. El verde casi negro da peso a los montos; el lima señala la acción. El resto es blanco, verde muy pálido y líneas finas.",
+    "keyCharacteristics": [
+      "Montos grandes, texto breve.",
+      "Listas con líneas finas; paneles solo para lo que pide una acción.",
+      "El estado de cada persona se entiende sin depender del color."
+    ],
+    "rules": [
+      {
+        "name": "The Lime Acts Rule",
+        "body": "El lima solo marca lo que se puede hacer ahora; nunca decora ni indica estado. Encima lleva texto verde noche, nunca blanco.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do mantener Cobrar una cuenta a un toque.",
+      "Do mostrar con texto el estado y el monto junto a las personas.",
+      "Do ordenar primero lo que espera una acción."
+    ],
+    "donts": [
+      "Don't usar lima en textos, estados o adornos.",
+      "Don't poner tarjetas dentro de paneles.",
+      "Don't parecer un banco ni recargar las pantallas."
+    ]
+  }
+}
